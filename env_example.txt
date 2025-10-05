@@ -1,0 +1,13 @@
+# SQL Server Configuration
+SQL_SERVER=your_server_name
+SQL_DATABASE=LogisticsDB
+SQL_USERNAME=your_username
+SQL_PASSWORD=your_password
+
+# Airflow Configuration
+AIRFLOW_HOME=/path/to/airflow
+AIRFLOW__CORE__DAGS_FOLDER=/path/to/dags
+
+# Power BI Configuration
+POWER_BI_WORKSPACE_ID=your_workspace_id
+POWER_BI_DATASET_ID=your_dataset_id
